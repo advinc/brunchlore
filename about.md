@@ -16,6 +16,7 @@ Every card ends with a **conversation starter**, one line you can bring to the t
 - **Daily Inquiry:** one question, answered with a little history and a little wit.
 - **Lanes that rotate:** science, words, art, food, DIY, how things work, and whatever else turned out to be more interesting than expected.
 - **Sources on every card,** so you can keep pulling the thread.
+- **An iPhone app,** free on the [App Store]({{ site.app_store_url }}), with the daily card, a Home Screen widget and saved favorites.
 
 ## Who writes it
 

@@ -75,3 +75,8 @@ a { color: var(--num); }
 .card .body a { color: inherit; text-decoration: underline; text-decoration-style: dotted; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
 .card .body a:hover { text-decoration-style: solid; }
 .sources { opacity: .85; }
+.getapp { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; border: 1.5px solid var(--line); border-radius: 18px; padding: 16px 18px; margin: 22px 0 8px; }
+.getapp h2 { font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: var(--num); margin: 0 0 4px; font-family: Inter, sans-serif; }
+.getapp p { margin: 0; font-size: 15px; color: var(--muted); max-width: 380px; }
+.getapp-badge { display: inline-flex; min-height: 44px; align-items: center; }
+.getapp-badge img { display: block; height: 50px; width: auto; }

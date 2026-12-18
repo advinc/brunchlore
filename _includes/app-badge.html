@@ -1,0 +1,9 @@
+<aside class="getapp" aria-labelledby="getapp-h">
+  <div class="getapp-text">
+    <h2 id="getapp-h">{{ include.heading | default: "Today's card, on your iPhone" }}</h2>
+    <p>{{ include.blurb | default: "Free on the App Store. A new card every morning, a Home Screen widget, and you do not need an account." }}</p>
+  </div>
+  <a class="getapp-badge" href="{{ site.app_store_url }}" rel="noopener">
+    <img src="{{ '/assets/badges/app-store-black.svg' | relative_url }}" alt="Download on the App Store" width="150" height="50">
+  </a>
+</aside>
