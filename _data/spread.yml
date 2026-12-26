@@ -146,6 +146,15 @@
   blurb: "Free, open cookbooks by cuisine"
   url: /brothlore/
   status: app_soon   # once Apple approves the app: status live, plus App Store and Website buttons like BoneLore
+- id: beforelore
+  kind: lore
+  name: BeforeLore
+  emoji: "📋"         # stand-in until its icon is picked: then add icon and icon_dark
+  color: "#C4281C"
+  accent: "#C4281C"
+  blurb: "A project planner for people who were never taught how to run a project"
+  url: ""            # its page is not up yet: add the address and set status app_soon when it is
+  status: soon
 - id: brunchlore-iphone
   kind: brunchlore
   name: BrunchLore
